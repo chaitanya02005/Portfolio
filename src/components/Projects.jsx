@@ -8,7 +8,7 @@ import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import ProjectImage from "./utils/ProjectImage";
 import sentinellVideo from "../assets/Sentinell AI.mp4";
-import triptalesImg from "../assets/TripTails.png";
+import triptalesImg from "../assets/TripTails.jpg";
 
 const projects = [
     {
@@ -16,7 +16,7 @@ const projects = [
     description:
       "Devledger is a powerful, local-first command-line interface tool designed specifically for developers to effortlessly manage and split shared infrastructure costs. It provides secure, offline-first expense tracking, group management, and automated balance settlement to streamline financial collaboration.",
     code: "https://github.com//devledger.git",
-    image: "/devledger.png",
+    image: "/devledger.jpg",
     blurhash:"L56b13~q%LWBNaNaS2bbIoWVoffk",
     tags: ["Node.js", "CLI", "Chalk"]
   },
@@ -43,7 +43,7 @@ const projects = [
     description:
       "This end-to-end predictive analytics platform features an autonomous AI agent engineered specifically for comprehensive credit risk assessment. It leverages advanced machine learning models and Retrieval-Augmented Generation (RAG) to evaluate borrower profiles, mitigating financial risks with high accuracy.",
     code: "https://github.com//Credit_Risk_RAGSystem",
-    image: "/credit_risk.png",
+    image: "/credit_risk.jpg",
     blurhash:"LCQJl=?X~p-;^^IXIWV@-MN2IVfk",
     tags: ["Python", "RAG", "Streamlit"]
   }
