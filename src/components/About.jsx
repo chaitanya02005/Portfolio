@@ -1,17 +1,14 @@
 import React from 'react';
 import { cn } from "../lib/utils";
 import BlurImage from './utils/BlurImage';
-import { Helmet } from 'react-helmet-async';
+
 import profilePic from '../assets/profile_pic.jpg';
 import { motion } from 'framer-motion';
 
 const About = () => {
   return (
     <section className="about-container relative flex min-h-screen w-full items-center justify-center py-24 px-4 overflow-hidden">
-      <Helmet>
-        <title>Chaitanya Reddy - About</title>
-        <meta name="description" content="Learn more about Chaitanya Reddy, a passionate full-stack developer with expertise in React, Node.js, AI/ML, UI/UX design, and entrepreneurial ventures. Discover my journey and goals." />
-      </Helmet>
+
 
       <motion.div 
         initial={{ opacity: 0, y: 30 }}
