@@ -25,10 +25,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,       
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,       
+        "service_66bfo5k",       
+        "template_n4yz58j",       
         formRef.current,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY     
+        "tPy62Gr8SdTXcfWqf"     
       )
       .then(() => {
         setStatus(" Message sent successfully!");
